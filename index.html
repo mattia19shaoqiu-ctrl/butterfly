@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蝶栖羊城｜金斑喙凤蝶闪光海报</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="intro">
+      <p class="eyebrow">GYROSCOPE VIBE POSTER</p>
+      <h1>蝶栖羊城</h1>
+      <p class="desc">基于金斑喙凤蝶纹样的手机陀螺仪闪光海报实验</p>
+      <button id="enableMotion" class="motion-btn">开启陀螺仪效果</button>
+      <p class="hint">手机端点击开启。电脑端可移动鼠标预览视差与高光。</p>
+    </section>
+
+    <section class="poster-shell" aria-label="interactive poster">
+      <div class="poster" id="poster">
+        <div class="layer layer-bg" data-depth="0.10"></div>
+        <div class="layer layer-soft" data-depth="0.18"></div>
+        <div class="layer layer-mid" data-depth="0.28"></div>
+        <div class="layer layer-front" data-depth="0.45"></div>
+        <div class="layer layer-gloss" data-depth="0.62"></div>
+        <div class="layer layer-spark" data-depth="0.78"></div>
+        <div class="poster-vignette"></div>
+        <div class="poster-copy">
+          <span>TEINOPALPUS AUREUS</span>
+          <strong>蝶栖羊城</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="notes">
+      <h2>分层逻辑</h2>
+      <div class="grid">
+        <article><b>01 背景层</b><span>深蓝底纹，移动最慢，制造空间稳定感。</span></article>
+        <article><b>02 中景层</b><span>重复蝴蝶纹样微位移，形成图案漂浮感。</span></article>
+        <article><b>03 主体层</b><span>中央区域被强化，倾斜时移动更明显。</span></article>
+        <article><b>04 闪光层</b><span>金斑与绿色虹彩上叠加扫光，模拟蝶翼鳞粉反射。</span></article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
